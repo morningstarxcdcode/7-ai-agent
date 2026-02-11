@@ -15,7 +15,7 @@
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.20.0",
     "zustand": "^4.4.0",
-    "axios": "^1.6.0",
+    "axios": "^1.13.5",
     "recharts": "^2.10.0",
     "lucide-react": "^0.330.0",
     "framer-motion": "^10.16.0",
